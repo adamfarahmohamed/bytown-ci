@@ -1,0 +1,3 @@
+Q1: Package only runs if both tests pass. If one fails, package gets skipped.
+Q2: Continuous Delivery needs someone to approve the deployment, while Continuous Deployment does it automatically.
+Q3: GitHub Actions runs through GitHub, while Jenkins can run on your own server. A company might use Jenkins to have more control.
